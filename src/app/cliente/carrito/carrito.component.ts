@@ -65,12 +65,12 @@ export class CarritoComponent {
 
     // Vaciar carrito
     this.carrito = [];
-    this.carritoService.vaciarCarrito(); // Limpia el carrito en el servicio
+    this.carritoService.vaciarCarrito();
 
-    // Cerrar el formulario
+    
     this.checkoutForm = false;
 
-    // Resetear formulario
+  
     form.resetForm();
   }
 

@@ -29,8 +29,6 @@ export class LayoutBackComponent implements OnInit {
     this.sidebarStatusService.status$.subscribe(valorProcedenteDelHeader => {
       this.isActiveSidebar = valorProcedenteDelHeader;
     })
-  }
-
-  
+  } 
 
 }
